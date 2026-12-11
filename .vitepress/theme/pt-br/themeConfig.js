@@ -13,6 +13,12 @@ export const themeConfig = {
       ]
     },
     {
+      text: 'Essenciais',
+      items: [
+        { text: 'Binding Inputs', link: '/guide/Essentials/form-input-binding' }
+      ]
+    },
+    {
       text: 'Componentes',
       items: [
         {
